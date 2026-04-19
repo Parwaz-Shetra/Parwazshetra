@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Momo+Trust+Display&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">PS</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#edu">Education</a></li>
+        <li><a href="#future">Future</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+          >
+            🌙
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="intro-name">Parwaz Shetra</div>
+
+      <div class="intro-about" id="about">
+        <h2>About Me</h2>
+        <p>
+          I’m a Grade 10 high school student working towards my OSSD, with a
+          strong interest in technology and continuous learning. Born in India
+          and now studying in Canada, I enjoy exploring different cultures and
+          experiences that shape who I am. I’m passionate about coding and
+          building projects that challenge me to think creatively and logically.
+          Outside of academics, I stay active through badminton and kickboxing,
+          which help me stay focused, disciplined, and motivated. I’m always
+          looking to improve my skills, take on new challenges, and grow both
+          personally and academically.
+        </p>
+        <p>
+          Outside of school and sports, I enjoy experimenting with new ideas in
+          coding and learning how technology shapes the world around us. I like
+          working on small projects that help me improve my problem-solving
+          skills and creativity. I’m always curious, always learning, and I
+          enjoy pushing myself to try things I haven’t done before.
+        </p>
+      </div>
+
+      <div class="intro-edu" id="edu">
+        <h2>Education & Learning</h2>
+        <p>
+          My education is helping me build a strong academic foundation while
+          developing key skills in communication, problem-solving, and
+          technology. As I continue through high school, I plan to focus more on
+          computer science and related fields to strengthen my coding and
+          technical abilities.
+        </p>
+        <p><strong>Currently learning:</strong></p>
+        <ul>
+          <li>JavaScript DOM & event handling</li>
+          <li>Responsive design for mobile and ultrawide screens</li>
+          <li>Form validation and localStorage login systems</li>
+        </ul>
+      </div>
+
+      <div class="intro-future" id="future">
+        <h2>Future Goals</h2>
+        <p>
+          My goal is to build a strong portfolio filled with real-world projects
+          that showcase both design and functionality. I plan to expand into
+          advanced JavaScript and eventually learn React to build dynamic web
+          applications. I plan to expand this website and add more features in
+          it.
+        </p>
+        <p><strong>Coming soon:</strong></p>
+        <ul>
+          <li>A fully responsive personal portfolio with animations</li>
+          <li>A blog website with categories and search</li>
+          <li>A business website template for clients</li>
+          <li>Interactive UI features like modals and menus</li>
+        </ul>
+      </div>
+
+      <div class="intro-projects section" id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>Netflix Clone</h3>
+            <p>
+              A responsive homepage layout with clean sections, spacing, and
+              hover effects inspired by modern streaming platforms.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>Amazon Clone</h3>
+            <p>
+              Product grid layout with reusable components and structured design
+              focused on usability and clarity.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <h3>Login System</h3>
+            <p>
+              Signup and login interface using localStorage to store users and
+              validate form inputs.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="intro-future" id="contact">
+        <h2>Contact</h2>
+        <p>
+          I’m always open to feedback, collaboration, or new opportunities to
+          grow as a developer. If you’d like to connect, feel free to reach out.
+        </p>
+
+        <p><strong>Email:</strong> parwaz.work@gmail.com</p>
+        <p>
+          <strong>Resume:</strong>
+          <a class="resume" href="Resume.docx"> Download Here </a>
+        </p>
+        <p><strong>Instagram:</strong> @fymparwaz</p>
+        <p>
+          <strong>Interests:</strong> Web development, Badminton, Arts, and
+          Learning new skills.
+        </p>
+      </div>
+      <div class="footer">© 2026 Parwaz Shetra • Built with HTML & CSS</div>
+    </div>
+    <script>
+      const toggleBtn = document.getElementById("themeToggle");
+      const savedTheme = localStorage.getItem("theme");
+
+      if (savedTheme === "dark") {
+        document.body.classList.add("dark");
+        toggleBtn.textContent = "☀️";
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        document.body.classList.toggle("dark");
+        const isDark = document.body.classList.contains("dark");
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+        toggleBtn.textContent = isDark ? "☀️" : "🌙";
+      });
+    </script>
+  </body>
+</html>
